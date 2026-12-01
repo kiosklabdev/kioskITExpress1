@@ -1,0 +1,6 @@
+{
+  "name": "Kiosque IT Express",
+  "description": "Application web ergonomique et réactive pour techniciens de guichet informatique d'accueil (Kiosque IT) : création et clôture de tickets d'incidents en moins de 15 secondes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
