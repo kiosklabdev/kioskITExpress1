@@ -60,4 +60,9 @@
 - Ajout de la directive `@custom-variant dark (&:where(.dark, .dark *));` dans `src/index.css` afin que les classes `dark:*` de Tailwind CSS v4 réagissent au basculement de la classe `.dark` sur `<html>`.
 - Synchronisation de `color-scheme` (`light` / `dark`) pour adapter également les contrôles natifs et barres de défilement au thème actif.
 
+### `2026-12-01` — `docs(readme): add comprehensive README.md following best practices`
+- **Auteur (`user.name`) :** `Kiosk-lab` *(sans `user.email`)*
+- Création du fichier `README.md` complet à la racine du projet : présentation du workflow < 15s, fonctionnalités, stack technique, arborescence exacte du code source, guide d'installation, scripts npm, variables d'environnement, raccourcis clavier, accès de démo, sécurité RGPD/hors-ligne et convention de contribution.
+
+
 
