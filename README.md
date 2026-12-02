@@ -176,8 +176,7 @@ Définies dans `.env.example` (ne jamais commiter de secrets réels) :
 
 | Variable | Description |
 | :--- | :--- |
-| `GEMINI_API_KEY` | Clé API optionnelle injectée côté serveur/plateforme si des fonctions Gemini sont activées. |
-| `APP_URL` | URL publique de l'application (liens internes et redirections). |
+| `APP_URL` | URL publique de l'application (optionnelle en usage 100 % local). |
 | `DISABLE_HMR` | Désactive le Hot Module Replacement de Vite lorsque défini à `'true'`. |
 
 > **Note :** Les endpoints et identifiants ITSM/CMDB se configurent directement depuis l'interface **Admin & API ITSM** de l'application.

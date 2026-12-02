@@ -64,5 +64,11 @@
 - **Auteur (`user.name`) :** `Kiosk-lab` *(sans `user.email`)*
 - Création du fichier `README.md` complet à la racine du projet : présentation du workflow < 15s, fonctionnalités, stack technique, arborescence exacte du code source, guide d'installation, scripts npm, variables d'environnement, raccourcis clavier, accès de démo, sécurité RGPD/hors-ligne et convention de contribution.
 
+### `2026-12-02` — `chore(deps): remove unused Gemini API dependency and env configuration`
+- **Auteur (`user.name`) :** `Kiosk-lab` *(sans `user.email`)*
+- Suppression de la dépendance inutilisée `@google/genai` dans `package.json` et régénération du fichier de verrouillage `bun.lock` pour un fonctionnement 100 % local sans clé API.
+- Nettoyage de `GEMINI_API_KEY` dans `.env.example` et dans la documentation `README.md`.
+
+
 
 
